@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "id": "V01",
+      "title": "替换为公开样本标题",
+      "author": "替换为账号",
+      "url": "https://www.douyin.com/video/替换为真实ID",
+      "publish_time": "2026-12-01 12:00",
+      "like": 10000,
+      "comment": 100,
+      "collect": null,
+      "duration": 40,
+      "type": "单技法",
+      "core": "直接观察的一句话主张",
+      "structure": "0-2s结果前置 / 2-5s承诺 / 5-35s操作 / 35-40s收束",
+      "editing": "具体转场、倍率、关键帧和卡点观察",
+      "keywords": "标题公式与高频词",
+      "hashtags": "赛道标签 / 流量池标签 / 人设标签",
+      "color": "目测或工具测得的色彩观察",
+      "space": "画幅、机位、主体、安全区",
+      "audio": "人声、BGM、音效点位",
+      "subtitle": "位置、样式、节奏、参数上屏",
+      "hook": "结果前置",
+      "cta": "总结",
+      "relevance": 5,
+      "repro": 4,
+      "borrow": "可借鉴方向，不写效果保证",
+      "evidence_level": "L1",
+      "claim_type": "事实",
+      "verification": "",
+      "note": "collect=null 表示未取到，不表示0"
+    }
+  ]
+}

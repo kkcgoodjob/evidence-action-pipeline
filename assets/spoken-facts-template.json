@@ -1,0 +1,18 @@
+{
+  "version": "spoken-facts-v1.0",
+  "facts": [
+    {
+      "fact_id": "F01",
+      "claim": "填写可回查的事实",
+      "evidence_level": "L1",
+      "claim_type": "事实",
+      "status": "verified",
+      "source_ids": [
+        "S01"
+      ],
+      "logic_chain": "",
+      "caveat": "",
+      "verification": ""
+    }
+  ]
+}
